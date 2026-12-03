@@ -1,0 +1,21 @@
+id,input_text,expected_category,expected_valid
+1,A Dell laptop costs 65000 rupees.,Electronics,True
+2,An Apple iPhone costs 80000 rupees.,Electronics,True
+3,A Samsung television costs 45000 rupees.,Electronics,True
+4,A wireless Bluetooth speaker costs 3000 rupees.,Electronics,True
+5,An office chair costs 7500 rupees.,Furniture,True
+6,A wooden study table costs 12000 rupees.,Furniture,True
+7,A three-seat sofa costs 35000 rupees.,Furniture,True
+8,A wooden bookshelf costs 6000 rupees.,Furniture,True
+9,A cotton T-shirt costs 800 rupees.,Clothing,True
+10,A pair of denim jeans costs 1800 rupees.,Clothing,True
+11,A winter jacket costs 4000 rupees.,Clothing,True
+12,A pair of running shoes costs 2500 rupees.,Clothing,True
+13,A Python programming book costs 650 rupees.,Books,True
+14,A machine learning textbook costs 1200 rupees.,Books,True
+15,A science fiction novel costs 500 rupees.,Books,True
+16,A data science guidebook costs 900 rupees.,Books,True
+17,A cricket bat costs 2500 rupees.,Sports,True
+18,A football costs 1200 rupees.,Sports,True
+19,A badminton racket costs 1800 rupees.,Sports,True
+20,A basketball costs 1500 rupees.,Sports,True
