@@ -1,0 +1,30 @@
+
+COMPANY IT POLICY
+
+1. Password Security
+Employees must use passwords containing at least 12 characters.
+Passwords must include uppercase letters, lowercase letters,
+numbers, and special characters.
+Employees must not share their passwords with anyone.
+
+2. Company Laptops
+Company laptops are provided for authorized business activities.
+Employees must keep their laptops secure.
+Lost or stolen laptops must be reported to the IT department
+immediately.
+
+3. Software Installation
+Employees must obtain IT department approval before installing
+new software on company laptops.
+Unauthorized software installation is prohibited.
+
+4. IT Support
+Employees can contact the IT support team through
+support@samplecompany.com.
+IT support requests are handled Monday to Friday,
+from 9:00 AM to 6:00 PM.
+
+5. Data Security
+Employees must not share confidential company information
+with unauthorized individuals.
+Important company files must be stored in approved company storage.
