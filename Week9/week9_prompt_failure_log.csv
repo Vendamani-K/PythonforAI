@@ -1,0 +1,149 @@
+id,input_text,error,raw_output
+1,A Dell laptop costs 65000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='From the input text, we ...ated in the input text.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","From the input text, we can extract the following product information:
+
+* Product: Dell laptop
+* Price: 65000 rupees
+* Category: Not specified (assuming ""laptop"" is the category, but the text does not explicitly state the category)
+
+If the category is required, we can make an educated guess based on the product being a laptop, but it's not explicitly stated in the input text."
+2,An Apple iPhone costs 80000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...ne 13, iPhone 14, etc.)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: Apple iPhone
+- price: 80000 rupees
+- category: Smartphone (Note: This category can be further specified, e.g., iPhone 13, iPhone 14, etc.)"
+3,A Samsung television costs 45000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value=""Here's the extracted pro...n- Category: Television"", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here's the extracted product information:
+
+- Product: Samsung television
+- Price: 45000 rupees
+- Category: Television"
+4,A wireless Bluetooth speaker costs 3000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value=""Here is the extracted pr... mentioned in the text)"", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* Product: Wireless Bluetooth speaker
+* Price: 3000 rupees
+* Category: Not specified (assuming it's a speaker, but the category is not mentioned in the text)"
+5,An office chair costs 7500 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...egory: Office furniture', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: Office chair
+- price: 7500 rupees
+- category: Office furniture"
+6,A wooden study table costs 12000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr... mentioned in the text)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* Product: Wooden study table
+* Price: 12000 rupees
+* Category: Not specified (it can be categorized as ""Office furniture"" or ""Study table"", but the category is not mentioned in the text)"
+7,A three-seat sofa costs 35000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...pending on the context)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: A three-seat sofa
+- price: 35000 rupees
+- category: Sofa (or Furniture, depending on the context)"
+8,A wooden bookshelf costs 6000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...category, I can add it)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* Product: Wooden bookshelf
+* Price: 6000 rupees
+* Category: Not specified (if you provide the category, I can add it)"
+9,A cotton T-shirt costs 800 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value=""Here's the extracted pro...e category accordingly)"", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here's the extracted product information:
+
+- Product: Cotton T-shirt
+- Price: 800 rupees
+- Category: Clothing (assuming T-shirts are a type of clothing, but if you have more specific information, I can adjust the category accordingly)"
+10,A pair of denim jeans costs 1800 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Based on the input, here...ans is a type of jeans)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Based on the input, here is the extracted product information:
+
+* Product: Denim jeans
+* Price: 1800 rupees
+* Category: Jeans (assuming denim jeans is a type of jeans)"
+11,A winter jacket costs 4000 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value=""Here is the extracted pr... mentioned in the text."", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* product: Winter jacket
+* price: 4000 rupees
+* category: (not specified in the text)
+
+If you'd like, I can try to infer the category based on the description, but it's not explicitly mentioned in the text."
+12,A pair of running shoes costs 2500 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value=""Here's the extracted pro...category: Running shoes"", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here's the extracted product information:
+
+- product: Pair of running shoes
+- price: 2500 rupees
+- category: Running shoes"
+13,A Python programming book costs 650 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='From the given text, the... or ""Computer Science"".', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","From the given text, the product information can be extracted as follows:
+
+- Product: ""A Python programming book""
+- Price: 650 rupees
+- Category: Not specified (books are a broad category, but no specific subcategory is mentioned)
+
+If you want to categorize books into subcategories, you could categorize it as ""Programming"" or ""Computer Science""."
+14,A machine learning textbook costs 1200 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...egory: Machine Learning', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: Machine Learning Textbook
+- price: 1200 rupees
+- category: Machine Learning"
+15,A science fiction novel costs 500 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr... the intended category)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: science fiction novel
+- price: 500 rupees
+- category: book (or novel, but I assume book is the intended category)"
+16,A data science guidebook costs 900 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...re complete extraction)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: A data science guidebook
+- price: 900 rupees
+- category: Not specified (please provide the category for a more complete extraction)"
+17,A cricket bat costs 2500 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...Category: Not specified', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* Product: Cricket bat
+* Price: 2500 rupees
+* Category: Not specified"
+18,A football costs 1200 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...d in the provided text.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+- product: Football
+- price: 1200 rupees
+- category: (Not specified in the text)
+
+Note: The category is not mentioned in the provided text."
+19,A badminton racket costs 1800 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...tegory: (Not specified)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* Product: Badminton racket
+* Price: 1800 rupees
+* Category: (Not specified)"
+20,A basketball costs 1500 rupees.,"1 validation error for Product
+  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the extracted pr...mplete the information)', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid","Here is the extracted product information:
+
+* Product: Basketball
+* Price: 1500 rupees
+* Category: Not specified (please provide the category to complete the information)"

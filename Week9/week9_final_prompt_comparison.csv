@@ -1,0 +1,4 @@
+Prompt,Valid Responses,Correct Categories,Valid Schema Rate (%),Category Accuracy (%)
+Prompt A - Basic,0,0,0.0,0.0
+Prompt B - Improved,20,20,100.0,100.0
+Prompt A - Version 2,20,19,100.0,95.0
