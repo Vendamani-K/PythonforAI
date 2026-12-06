@@ -1,0 +1,36 @@
+## Part 2 – Pydantic Request and Response Models
+
+- Created SentimentRequest using Pydantic BaseModel.
+- Added text validation.
+- Restricted text length to 1–2000 characters.
+- Created SentimentResponse.
+- Used Literal to restrict sentiment categories to:
+  Positive, Negative, and Neutral.
+- Tested valid and invalid input.
+## Part 3 – FastAPI Application
+
+- Created the FastAPI application.
+- Implemented GET endpoints for home and health checks.
+- Implemented POST /extract-product.
+- Connected FastAPI with the local Ollama model.
+- Used Pydantic for request and response validation.
+- Enabled interactive API documentation through Swagger UI.
+
+## Part 4 – Error Handling and Logging
+
+- Configured Python logging.
+- Added informational logs for API requests.
+- Added error handling for Ollama failures.
+- Added controlled HTTP error responses.
+- Tested empty and missing input.
+- Tested maximum input length.
+- Verified successful and unsuccessful API requests.
+
+## Part 7 – Docker Deployment
+
+- Created a Dockerfile for the FastAPI application.
+- Built the Docker image.
+- Ran the application inside a Docker container.
+- Connected the container to Ollama running on the host.
+- Verified container status and application logs.
+- Tested API endpoints through Swagger UI.
