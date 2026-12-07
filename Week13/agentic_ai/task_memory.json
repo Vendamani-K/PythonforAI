@@ -1,0 +1,13 @@
+{
+    "task_001": {
+        "state": {
+            "project": {
+                "name": "Agentic AI Assessment",
+                "status": "In Progress",
+                "deadline": "2026-12-31"
+            }
+        },
+        "status": "completed",
+        "completed_step": 1
+    }
+}
