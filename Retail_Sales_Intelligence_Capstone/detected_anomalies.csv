@@ -1,0 +1,201 @@
+Order Date,Region,State,Category,Sub-Category,Segment,Sales,Profit,Quantity,Anomaly
+2015-09-17,East,Pennsylvania,Furniture,Bookcases,Consumer,3083.43,-1665.0522,7,-1
+2016-12-05,Central,Wisconsin,Furniture,Chairs,Corporate,1951.84,585.552,8,-1
+2014-09-08,Central,Texas,Technology,Machines,Consumer,8159.952,-1359.992,8,-1
+2015-01-02,East,Ohio,Technology,Machines,Corporate,1188.0,-950.4,9,-1
+2014-06-01,Central,Minnesota,Furniture,Chairs,Home Office,2001.86,580.5394,7,-1
+2016-09-11,West,California,Technology,Accessories,Consumer,3347.37,636.0003,13,-1
+2014-09-19,Central,Texas,Technology,Machines,Corporate,3059.982,-509.997,3,-1
+2014-09-19,Central,Texas,Technology,Machines,Corporate,2519.958,-251.9958,7,-1
+2014-11-04,East,New York,Technology,Machines,Home Office,3991.98,1995.99,2,-1
+2016-09-01,East,New York,Office Supplies,Binders,Home Office,4355.168,1415.4296,4,-1
+2014-09-21,West,Washington,Technology,Copiers,Consumer,1799.97,701.9883,3,-1
+2016-09-08,Central,Texas,Furniture,Bookcases,Consumer,2396.2656,-317.1528,4,-1
+2017-12-08,West,California,Furniture,Bookcases,Consumer,1336.829,31.4548,13,-1
+2016-04-22,West,Arizona,Furniture,Tables,Home Office,1272.63,-814.4832,6,-1
+2014-10-29,Central,Illinois,Technology,Phones,Consumer,2735.952,341.994,6,-1
+2015-03-16,South,Georgia,Office Supplies,Binders,Consumer,6354.95,3177.475,5,-1
+2017-01-22,West,Montana,Technology,Copiers,Home Office,2999.95,1379.977,5,-1
+2015-08-24,Central,Texas,Office Supplies,Storage,Consumer,724.08,-135.765,14,-1
+2017-11-04,South,North Carolina,Technology,Machines,Corporate,7999.98,-3839.9904,4,-1
+2017-09-02,Central,Michigan,Technology,Accessories,Home Office,1928.78,829.3754,7,-1
+2017-11-28,East,Pennsylvania,Furniture,Tables,Home Office,2065.32,-619.596,12,-1
+2017-01-07,Central,Michigan,Technology,Machines,Corporate,3059.982,679.996,2,-1
+2014-05-21,South,Virginia,Office Supplies,Binders,Corporate,2715.93,1276.4871,7,-1
+2015-07-31,East,New York,Technology,Accessories,Consumer,2309.65,762.1845,7,-1
+2015-12-21,West,Washington,Furniture,Tables,Consumer,1618.37,356.0414,13,-1
+2015-04-27,East,District of Columbia,Technology,Machines,Consumer,1379.92,648.5624,8,-1
+2016-03-01,East,New York,Technology,Machines,Consumer,4899.93,2400.9657,7,-1
+2014-12-20,South,Virginia,Furniture,Tables,Home Office,2244.48,493.7856,7,-1
+2016-04-08,Central,Texas,Office Supplies,Binders,Consumer,1088.792,-1850.9464,4,-1
+2017-09-09,East,Pennsylvania,Technology,Phones,Corporate,1931.958,-386.3916,7,-1
+2014-12-12,West,California,Furniture,Tables,Consumer,3610.848,135.4068,12,-1
+2017-12-18,East,New York,Office Supplies,Appliances,Consumer,1704.56,511.368,13,-1
+2014-12-19,South,Alabama,Furniture,Chairs,Consumer,1819.86,163.7874,14,-1
+2015-10-15,Central,Texas,Furniture,Chairs,Consumer,2453.43,-350.49,5,-1
+2016-11-26,South,Alabama,Technology,Machines,Corporate,3040.0,1459.2,8,-1
+2015-03-19,West,Washington,Technology,Copiers,Corporate,3149.93,1480.4671,7,-1
+2017-10-30,West,California,Office Supplies,Appliances,Consumer,1702.12,510.636,14,-1
+2014-12-01,Central,Wisconsin,Furniture,Chairs,Consumer,2807.84,673.8816,8,-1
+2017-09-22,East,Pennsylvania,Office Supplies,Supplies,Consumer,4663.736,-1049.3406,7,-1
+2017-10-03,Central,Minnesota,Office Supplies,Binders,Consumer,1793.98,843.1706,2,-1
+2016-09-19,East,Rhode Island,Office Supplies,Storage,Home Office,1606.23,481.869,9,-1
+2016-05-07,East,New York,Technology,Machines,Consumer,3999.95,1159.9855,5,-1
+2014-03-17,East,New York,Furniture,Tables,Corporate,1579.746,-447.5947,7,-1
+2016-05-21,West,Nevada,Technology,Machines,Corporate,2396.4,179.73,10,-1
+2014-11-19,East,New York,Technology,Phones,Consumer,4548.81,1228.1787,7,-1
+2014-07-25,West,California,Office Supplies,Supplies,Consumer,8187.65,327.506,5,-1
+2017-08-15,East,Pennsylvania,Office Supplies,Storage,Corporate,1801.632,-337.806,6,-1
+2017-11-01,West,Washington,Furniture,Tables,Consumer,2665.62,239.9058,9,-1
+2017-10-22,East,New York,Technology,Copiers,Home Office,11199.968,3919.9888,4,-1
+2017-10-22,East,New York,Technology,Phones,Home Office,2399.6,647.892,8,-1
+2017-11-13,East,Ohio,Technology,Machines,Corporate,652.995,-935.9595,7,-1
+2017-11-28,East,New York,Technology,Phones,Corporate,1979.89,494.9725,11,-1
+2014-03-18,South,Florida,Technology,Machines,Home Office,22638.48,-1811.0784,6,-1
+2014-04-12,West,California,Technology,Phones,Corporate,1075.088,94.0702,14,-1
+2017-04-08,South,Georgia,Office Supplies,Binders,Corporate,2690.97,1264.7559,3,-1
+2017-10-19,South,North Carolina,Office Supplies,Binders,Home Office,1633.188,-1306.5504,4,-1
+2017-04-17,West,Colorado,Technology,Machines,Home Office,2549.985,-3399.98,5,-1
+2015-08-28,Central,Illinois,Technology,Copiers,Corporate,2799.96,874.9875,5,-1
+2014-11-17,East,Delaware,Office Supplies,Storage,Corporate,2934.33,792.2691,7,-1
+2015-12-15,East,Ohio,Technology,Accessories,Consumer,2025.36,607.608,6,-1
+2015-12-15,East,Ohio,Technology,Machines,Consumer,1799.994,-2639.9912,2,-1
+2017-11-09,East,Maryland,Office Supplies,Storage,Corporate,1633.14,473.6106,9,-1
+2017-05-08,West,California,Technology,Copiers,Home Office,3359.952,1049.985,6,-1
+2014-04-05,South,Virginia,Office Supplies,Supplies,Corporate,4164.05,83.281,5,-1
+2017-10-01,East,New York,Technology,Machines,Home Office,1704.89,767.2005,11,-1
+2014-11-11,Central,Texas,Office Supplies,Binders,Consumer,896.99,-1480.0335,5,-1
+2015-12-04,East,New York,Technology,Phones,Consumer,1799.75,539.925,5,-1
+2015-09-24,Central,Iowa,Furniture,Chairs,Home Office,1408.1,394.268,10,-1
+2017-11-19,East,New York,Office Supplies,Appliances,Corporate,2504.74,626.185,7,-1
+2017-09-07,Central,Missouri,Office Supplies,Binders,Home Office,1577.94,757.4112,3,-1
+2017-07-03,West,Washington,Technology,Accessories,Home Office,1687.8,742.632,4,-1
+2016-07-25,South,Mississippi,Furniture,Tables,Consumer,2430.08,388.8128,8,-1
+2017-11-24,South,Kentucky,Office Supplies,Storage,Home Office,1443.96,375.4296,12,-1
+2014-08-09,West,Washington,Office Supplies,Binders,Consumer,2060.744,643.9825,7,-1
+2016-12-17,West,California,Furniture,Tables,Consumer,2003.52,-325.572,6,-1
+2016-07-07,West,California,Technology,Copiers,Consumer,2799.96,944.9865,5,-1
+2017-04-08,East,New Jersey,Office Supplies,Storage,Home Office,2591.56,621.9744,4,-1
+2014-09-29,East,Pennsylvania,Office Supplies,Storage,Corporate,1801.632,-337.806,6,-1
+2015-08-24,South,Kentucky,Technology,Machines,Consumer,3080.0,1416.8,7,-1
+2014-09-23,Central,Minnesota,Office Supplies,Binders,Consumer,9449.95,4630.4755,5,-1
+2014-09-19,South,North Carolina,Technology,Machines,Consumer,2624.985,-944.9946,3,-1
+2017-11-17,East,Delaware,Technology,Copiers,Consumer,10499.97,5039.9856,3,-1
+2017-04-01,West,California,Technology,Machines,Corporate,4799.984,359.9988,2,-1
+2016-04-16,East,New Jersey,Technology,Machines,Corporate,9099.93,2365.9818,7,-1
+2017-08-23,South,Florida,Technology,Phones,Consumer,4367.896,327.5922,13,-1
+2015-12-04,South,Tennessee,Office Supplies,Binders,Consumer,1598.058,-1065.372,7,-1
+2017-03-21,Central,Oklahoma,Furniture,Chairs,Consumer,1805.88,523.7052,6,-1
+2017-12-24,West,California,Technology,Copiers,Home Office,2879.952,1007.9832,6,-1
+2016-09-11,South,Virginia,Technology,Copiers,Consumer,1599.92,751.9624,8,-1
+2015-04-07,Central,Texas,Office Supplies,Appliances,Consumer,463.248,-1181.2824,8,-1
+2016-12-18,East,New Jersey,Office Supplies,Binders,Corporate,1793.98,843.1706,2,-1
+2017-11-02,South,Kentucky,Technology,Accessories,Corporate,2249.91,517.4793,9,-1
+2017-12-07,Central,Illinois,Office Supplies,Binders,Corporate,1889.99,-2929.4845,5,-1
+2015-11-09,East,New York,Technology,Machines,Home Office,2321.9,1114.512,2,-1
+2015-01-03,Central,Texas,Furniture,Bookcases,Consumer,1352.3976,-437.5404,9,-1
+2017-11-30,South,North Carolina,Furniture,Tables,Consumer,1781.682,-653.2834,7,-1
+2014-09-14,East,New York,Technology,Machines,Consumer,2799.96,1371.9804,4,-1
+2016-05-27,Central,Michigan,Furniture,Chairs,Corporate,3504.9,700.98,5,-1
+2015-10-10,South,Florida,Office Supplies,Storage,Consumer,1801.632,-337.806,6,-1
+2016-03-03,Central,Texas,Office Supplies,Supplies,Consumer,3930.072,-786.0144,3,-1
+2016-05-30,South,Virginia,Furniture,Tables,Corporate,2275.5,386.835,10,-1
+2016-05-30,South,Virginia,Technology,Accessories,Corporate,1979.7,653.301,6,-1
+2017-11-19,Central,Texas,Office Supplies,Binders,Consumer,1525.188,-2287.782,6,-1
+2017-10-02,South,Tennessee,Furniture,Tables,Home Office,2314.116,-1002.7836,7,-1
+2016-12-03,West,California,Technology,Accessories,Consumer,1649.95,659.98,5,-1
+2017-12-02,Central,Nebraska,Technology,Phones,Consumer,2479.96,743.988,4,-1
+2017-03-31,South,Georgia,Technology,Copiers,Corporate,2999.95,1439.976,5,-1
+2014-09-29,West,Washington,Furniture,Tables,Home Office,2348.82,399.2994,9,-1
+2015-05-08,East,New York,Technology,Copiers,Consumer,2799.944,1014.9797,7,-1
+2014-10-14,Central,Texas,Technology,Copiers,Consumer,1999.96,624.9875,5,-1
+2016-03-13,West,California,Office Supplies,Supplies,Corporate,4912.59,196.5036,3,-1
+2015-09-17,East,New York,Furniture,Bookcases,Consumer,4228.704,158.5764,6,-1
+2017-09-15,West,California,Office Supplies,Binders,Consumer,2357.488,884.058,7,-1
+2016-03-10,West,California,Technology,Phones,Home Office,4158.912,363.9048,8,-1
+2015-11-07,South,Florida,Office Supplies,Binders,Corporate,1345.485,-1031.5385,5,-1
+2017-09-20,East,New York,Furniture,Chairs,Consumer,2888.127,609.7157,11,-1
+2016-11-13,East,New York,Technology,Phones,Home Office,2279.96,592.7896,4,-1
+2014-12-27,East,New York,Furniture,Chairs,Home Office,767.214,161.9674,14,-1
+2017-08-18,West,Washington,Office Supplies,Binders,Corporate,2793.528,942.8157,9,-1
+2017-10-05,East,New York,Technology,Machines,Corporate,5199.96,1351.9896,4,-1
+2016-05-23,East,Pennsylvania,Technology,Copiers,Consumer,8399.976,1119.9968,4,-1
+2016-12-02,East,Rhode Island,Office Supplies,Storage,Home Office,2079.4,582.232,5,-1
+2017-01-16,Central,Michigan,Office Supplies,Binders,Consumer,5443.96,2504.2216,4,-1
+2016-12-23,East,Rhode Island,Technology,Copiers,Corporate,1999.96,899.982,4,-1
+2014-11-17,East,New York,Office Supplies,Binders,Consumer,2152.776,726.5619,3,-1
+2014-11-17,East,New York,Furniture,Bookcases,Consumer,4007.84,-50.098,10,-1
+2017-01-13,Central,Missouri,Office Supplies,Supplies,Corporate,4164.05,83.281,5,-1
+2014-12-14,East,New York,Technology,Machines,Consumer,6999.96,2239.9872,4,-1
+2016-12-25,West,Washington,Furniture,Tables,Consumer,1747.25,629.01,5,-1
+2014-10-31,East,Ohio,Furniture,Tables,Corporate,1421.664,-734.5264,8,-1
+2014-06-17,West,Washington,Office Supplies,Binders,Consumer,3266.376,1061.5722,3,-1
+2016-10-02,Central,Indiana,Technology,Copiers,Corporate,17499.95,8399.976,5,-1
+2016-08-21,West,California,Furniture,Tables,Corporate,2887.056,180.441,9,-1
+2015-12-01,West,Washington,Furniture,Tables,Home Office,1913.4,401.814,9,-1
+2015-05-31,Central,Minnesota,Furniture,Chairs,Consumer,2567.84,770.352,8,-1
+2017-07-24,West,California,Technology,Copiers,Corporate,2399.96,839.986,5,-1
+2017-11-26,Central,Indiana,Technology,Phones,Home Office,1879.96,545.1884,4,-1
+2017-03-26,Central,Texas,Technology,Copiers,Corporate,2399.96,569.9905,5,-1
+2017-08-17,East,Pennsylvania,Furniture,Chairs,Consumer,4416.174,-630.882,9,-1
+2015-02-21,East,Maryland,Office Supplies,Binders,Consumer,2541.98,1270.99,2,-1
+2016-09-13,Central,Nebraska,Furniture,Furnishings,Consumer,1336.44,387.5676,14,-1
+2014-01-06,South,Kentucky,Furniture,Chairs,Home Office,2573.82,746.4078,9,-1
+2015-12-19,East,New Hampshire,Technology,Accessories,Home Office,2249.91,517.4793,9,-1
+2017-07-14,East,Ohio,Technology,Phones,Consumer,1889.946,-377.9892,9,-1
+2017-12-09,South,Kentucky,Technology,Copiers,Consumer,1399.98,629.991,2,-1
+2015-11-23,East,New Jersey,Office Supplies,Appliances,Consumer,2625.12,735.0336,8,-1
+2014-03-21,South,Virginia,Technology,Phones,Corporate,3499.93,909.9818,7,-1
+2014-09-09,South,North Carolina,Technology,Machines,Consumer,1299.99,-571.9956,2,-1
+2015-12-27,East,Ohio,Furniture,Tables,Corporate,1548.99,-464.697,9,-1
+2016-10-04,East,Rhode Island,Technology,Copiers,Home Office,5399.91,2591.9568,9,-1
+2014-12-31,East,Rhode Island,Technology,Accessories,Home Office,1687.8,742.632,4,-1
+2015-04-28,Central,Michigan,Office Supplies,Binders,Home Office,3812.97,1906.485,3,-1
+2016-11-25,East,Ohio,Technology,Machines,Consumer,4499.985,-6599.978,5,-1
+2016-11-04,South,North Carolina,Furniture,Tables,Corporate,876.3,-292.1,10,-1
+2016-10-21,West,Nevada,Office Supplies,Binders,Home Office,4535.976,1644.2913,3,-1
+2015-09-27,South,Virginia,Technology,Phones,Consumer,1871.88,561.564,12,-1
+2017-08-13,South,Tennessee,Office Supplies,Binders,Consumer,1614.582,-1237.8462,6,-1
+2017-06-17,East,New York,Technology,Machines,Home Office,3404.5,1668.205,5,-1
+2017-08-17,West,California,Office Supplies,Appliances,Corporate,2518.29,654.7554,9,-1
+2017-11-03,West,California,Furniture,Tables,Home Office,1673.184,20.9148,12,-1
+2016-03-10,West,California,Technology,Machines,Home Office,3357.6,377.73,3,-1
+2015-05-22,West,California,Technology,Machines,Consumer,2973.32,334.4985,7,-1
+2017-03-23,West,Washington,Technology,Copiers,Consumer,13999.96,6719.9808,4,-1
+2015-11-21,East,Pennsylvania,Furniture,Tables,Consumer,1252.704,-480.2032,8,-1
+2015-11-08,East,New York,Technology,Machines,Corporate,4643.8,2229.024,4,-1
+2015-09-20,South,Tennessee,Office Supplies,Binders,Consumer,1369.764,-913.176,6,-1
+2016-12-25,East,New York,Furniture,Chairs,Consumer,2563.056,313.2624,8,-1
+2017-07-26,West,California,Technology,Accessories,Corporate,1649.95,659.98,5,-1
+2017-01-26,South,Georgia,Technology,Phones,Consumer,2939.93,764.3818,7,-1
+2016-02-02,South,Virginia,Technology,Machines,Consumer,8749.95,2799.984,5,-1
+2016-07-28,East,Pennsylvania,Office Supplies,Binders,Consumer,1369.764,-913.176,6,-1
+2016-12-01,South,Virginia,Office Supplies,Appliances,Corporate,2104.55,694.5015,7,-1
+2015-06-16,East,New York,Office Supplies,Binders,Consumer,3050.376,1143.891,3,-1
+2016-01-31,South,Georgia,Office Supplies,Binders,Home Office,1270.99,635.495,1,-1
+2017-10-13,West,California,Office Supplies,Binders,Corporate,5083.96,1906.485,5,-1
+2016-10-17,Central,Missouri,Office Supplies,Appliances,Home Office,1927.59,751.7601,7,-1
+2015-12-01,West,California,Furniture,Chairs,Home Office,2676.672,267.6672,9,-1
+2017-08-27,East,Pennsylvania,Technology,Accessories,Corporate,1119.888,209.979,14,-1
+2015-12-24,Central,Missouri,Technology,Copiers,Corporate,4899.93,2302.9671,7,-1
+2017-10-16,South,Tennessee,Furniture,Tables,Corporate,1875.258,-968.8833,7,-1
+2014-09-02,South,Arkansas,Office Supplies,Binders,Consumer,1793.98,843.1706,2,-1
+2016-12-17,Central,Michigan,Office Supplies,Binders,Consumer,9892.74,4946.37,13,-1
+2015-11-02,East,New York,Furniture,Chairs,Home Office,2621.322,553.3902,11,-1
+2016-01-23,East,Vermont,Office Supplies,Storage,Corporate,1564.29,406.7154,13,-1
+2016-06-24,West,California,Technology,Machines,Consumer,4476.8,503.64,4,-1
+2017-08-21,East,New York,Office Supplies,Binders,Consumer,4305.552,1453.1238,6,-1
+2017-09-02,South,Kentucky,Office Supplies,Binders,Consumer,1577.94,757.4112,3,-1
+2014-09-20,East,New York,Technology,Phones,Consumer,1349.91,661.4559,9,-1
+2014-09-12,East,New York,Furniture,Chairs,Consumer,3785.292,420.588,6,-1
+2017-01-03,West,California,Office Supplies,Binders,Consumer,2022.272,682.5168,8,-1
+2014-11-11,West,Washington,Office Supplies,Binders,Corporate,2033.584,762.594,2,-1
+2015-01-28,South,North Carolina,Furniture,Tables,Consumer,4297.644,-1862.3124,13,-1
+2016-11-26,West,California,Furniture,Bookcases,Consumer,3406.664,160.3136,8,-1
+2016-06-06,West,California,Technology,Phones,Home Office,3023.928,226.7946,9,-1
+2015-11-08,East,Vermont,Furniture,Bookcases,Corporate,4404.9,1013.127,5,-1
+2014-07-26,Central,Texas,Office Supplies,Binders,Consumer,2177.584,-3701.8928,8,-1
+2015-03-26,West,Washington,Furniture,Tables,Corporate,3393.68,610.8624,8,-1
+2016-09-04,West,California,Technology,Copiers,Consumer,2799.96,944.9865,5,-1
+2017-06-01,Central,Indiana,Furniture,Chairs,Corporate,1925.88,539.2464,6,-1
+2017-06-01,Central,Indiana,Office Supplies,Appliances,Corporate,2405.2,793.716,8,-1
