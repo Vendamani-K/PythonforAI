@@ -50,7 +50,6 @@ def generate_plan(user_request: str) -> AgentPlan:
     RULE 4:
     If the user asks for a complete project report,
     use these tools in this exact order:
-
     1. search_project
     2. calculate_remaining_days
     3. prepare_project_report
@@ -60,69 +59,42 @@ def generate_plan(user_request: str) -> AgentPlan:
 
     RULE 6:
     For tools that depend on previous results,
-    use an empty arguments dictionary .
+    use an empty arguments dictionary {{}}.
     The execution engine will provide their arguments.
 
     RULE 7:
     Use only the available tools.
 
-            RULE 8:
-        Always number steps sequentially starting from 1.
+    RULE 8:
+    Always number steps sequentially starting from 1.
 
-        RULE 9:
-        NEVER generate an empty steps list when the user
-        requests an action that can be completed using
-        the available tools.
+    RULE 9:
+    NEVER generate an empty steps list when the user's
+    request can be completed using available tools.
 
-        RULE 10:
-        For a complete project report, ALWAYS generate
-        exactly these three steps:
+    RULE 10:
+    For a complete project report, ALWAYS generate
+    exactly these three steps:
 
-        Step 1:
-        tool_name = search_project
-        arguments = {"project_name": "Agentic AI"}
+    Step 1:
+    tool_name = search_project
+    arguments = {{"project_name": "Agentic AI"}}
 
-        Step 2:
-        tool_name = calculate_remaining_days
-        arguments = {}
+    Step 2:
+    tool_name = calculate_remaining_days
+    arguments = {{}}
 
-        Step 3:
-        tool_name = prepare_project_report
-        arguments = {}
+    Step 3:
+    tool_name = prepare_project_report
+    arguments = {{}}
 
-        RULE 11:
-        The goal must describe what the user wants to accomplish.
-        Do not use the goal as a replacement for execution steps.
+    RULE 11:
+    The goal must describe what the user wants to accomplish.
+    Do not use the goal as a replacement for execution steps.
 
-        EXAMPLE:
-
-        For the request:
-        "Prepare a complete report for the Agentic AI project."
-
-Generate:
-
-{
-    "goal": "Prepare project report",
-    "steps": [
-        {
-            "step_number": 1,
-            "tool_name": "search_project",
-            "arguments": {
-                "project_name": "Agentic AI"
-            }
-        },
-        {
-            "step_number": 2,
-            "tool_name": "calculate_remaining_days",
-            "arguments": {}
-        },
-        {
-            "step_number": 3,
-            "tool_name": "prepare_project_report",
-            "arguments": {}
-        }
-    ]
-}
+    EXAMPLE:
+    For a complete project report, generate all three steps
+    in the exact order specified in RULE 10.
 
     USER REQUEST:
     {user_request}
@@ -142,5 +114,11 @@ Generate:
     plan = AgentPlan.model_validate_json(
         response.message.content
     )
+
+    if not plan.steps:
+        raise ValueError(
+            "AI generated an empty plan. "
+            "Please try generating the plan again."
+        )
 
     return plan
